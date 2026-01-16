@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function doWork() {
+            console.log("provide magik");
+        }
+        const input = prompt("Podaj wartosc");
+        switch (input) {
+            case "1":
+                console.log("Przelaczam na dzial informacji");
+                break;
+            case "2":
+            case "5":
+            case "8":
+                console.log("hakuje...");
+                break;
+            case "3":
+                alert("haslo: okon");
+            case "4":
+            case "6":
+            case "7":
+            case "9": 
+                doWork();
+                break;
+            case "secretInput":
+                console.log("secretInput");
+                break;
+            default:
+                console.log("not implement metod");
+        }
+
+    function doWork() {
+        console.log("provide magik");
+    }
+
+    input = prompt("Podaj wartosc");
+
+    /*
+        Preferujemy instrukcję if/else zamiast switch,
+        ponieważ:
+        - sprawdzamy wiele warunków logicznych (OR)
+        - łatwiej dodać złożone porównania
+        - mamy pełną kontrolę nad kolejnością sprawdzania
+        Program przechodzi przez warunki od góry do dołu
+        i wykonuje pierwszy pasujący blok.
+    */
+    if (input === "1") {
+        console.log("Przelaczam na dzial informacji");
+
+    } else if (input === "2" || input === "5" || input === "8") {
+        console.log("hakuje...");
+
+    } else if (input === "3") {
+        alert("haslo: okon");
+        doWork();
+
+    } else if (
+        input === "4" ||
+        input === "6" ||
+        input === "7" ||
+        input === "9"
+    ) {
+        doWork();
+
+    } else if (input === "secretInput") {
+        console.log("secretInput");
+
+    } else {
+        console.log("not implement metod");
+    }
+</script>
+
+</body>
+</html>
